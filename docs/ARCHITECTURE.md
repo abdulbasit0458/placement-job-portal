@@ -6,7 +6,7 @@ Assumption: the briefing does not name the 12 modules, so this list is proposed.
 M = Mandatory, S = Stretch.
 
 | # | Module | User story | Scope |
-|---|--------|------------|-------|
+|---|---|---|---|
 | 1 | Authentication and roles | As a Candidate or Employer, I can register and log in so that I reach my own features. | M |
 | 2 | Candidate profiles | As a Candidate, I can maintain my profile and CV so that employers can assess me. | M |
 | 3 | Company profiles | As an Employer, I can manage my company page so that candidates can trust my jobs. | M |
